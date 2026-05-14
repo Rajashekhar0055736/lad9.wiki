@@ -1,3 +1,0 @@
-- Add, edit, and delete tasks
-- Mark tasks as complete
-- Responsive design
